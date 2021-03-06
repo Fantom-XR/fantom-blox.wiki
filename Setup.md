@@ -1,24 +1,24 @@
-👋 Welcome! These instructions include setup + hosting for qbot on repl.it.
+👋 Welcome! These instructions include setup + hosting for Fantom Blox on repl.it.
 
 ## 🌵 Create a repl.it account.
 First step is to create an account at [https://repl.it](https://repl.it). To do this, head to [https://repl.it/signup](https://repl.it/signup) and sign up.
 
-## ➕ Create the Fantom Blox repl and download qbot on it.
+## ➕ Create the Fantom Blox repl and download Fantom Blox on it.
 Once you've created an account at repl.it signed in to it, head to the home page at [https://repl.it/~](https://repl.it/~) and select "new repl" at the top right.
 
-![Example](https://i.gyazo.com/6f69e635af6a4d778702a72e40548039.png)
+![Example](https://media.discordapp.net/attachments/817822882213789746/817824221631086652/unknown.png?width=1025&height=49)
 
 Then set the language to "Nodejs" and click on "Create Repl".
 
-![Example](https://i.gyazo.com/044630fb8d346bc4ae2a486430e7e031.gif)
+![Example](https://media.discordapp.net/attachments/817822882213789746/817824325843288145/68747470733a2f2f692e6779617a6f2e636f6d2f303434363330666238643334366263346165326134383634333065376530.gif?width=591&height=422)
 
 Right click in the editor and click on "Command Palette". Then search and select "Open Shell".
 
-![Example](https://i.gyazo.com/bdf5f8fc51237b01df9fbca76ecf4c28.gif)
+![Example](https://cdn.discordapp.com/attachments/817822882213789746/817824474681704498/68747470733a2f2f692e6779617a6f2e636f6d2f626466356638666335313233376230316466396662636137366563663463.gif)
 
 Next, download Fantom Blox to your project in the shell (the bottom right of the screen) with `git clone https://github.com/Fantom-XR/fantom-blox.git`.
 
-Move the Fantom Blox files out of the qbot folder and instead into the main app directory with `mv ./fantom-blox/* ./`.
+Move the Fantom Blox files out of the Fantom Blox folder and instead into the main app directory with `mv ./fantom-blox/* ./`.
 
 Finally, delete the unnecessary fantom-blox folder by clicking the 3 dots to the right of the fantom-blox folder under "Files" and selecting "Delete". When prompted, confirm deleting the folder by clicking "Yes, delete this folder".
 
@@ -52,15 +52,15 @@ Now you are on your application's setting page. Click Bot on the side.
 
 At the top right, click Add Bot.
 
-![Example](https://i.gyazo.com/6a9f92e47cedebc803ab886a68807bd4.png)
+![Example](https://media.discordapp.net/attachments/817822882213789746/817824512631636019/unknown.png)
 
 Then click Yes, do it. 
 
-![Example](https://i.gyazo.com/2bb4da3f0e990fa3e0471792076e0e40.png)
+![Example](https://media.discordapp.net/attachments/817822882213789746/817824535910809651/unknown.png)
 
 You now have a bot account! Now make sure you **disable** Public Bot so only you can add the bot to a server.
 
-![Example](https://i.gyazo.com/f18e30f510204a91f8f36b72553b749a.png)
+![Example](https://media.discordapp.net/attachments/817822882213789746/817824558735818752/unknown.png?width=1025&height=131)
 
 The next step you have to do is copy the token. To do this, click Copy under Click to Reveal Token.
 
@@ -72,44 +72,44 @@ What do you want to be the prefix for your commands? It can be anything.
 ### 🍪 cookie
 To find this, you need to create a bot account at https://roblox.com in an incognito tab (because logging out invalidates the cookie) and give it a rank that can manage roles in your group. Then, right click anywhere and click Inspect Element or Inspect. At the top of the code that popped u you will see some tabs like Elements and Console. For this, you will need to go to Application. If you don't see it, click the >> and then Application. Then, on the left side of the Inspect Element popup, click the arrow by Cookies. Then, select https://roblox.com - you will then see some information. Next, copy the value of .ROBLOSECURITY.
 
-Please note that by sharing this with qbot, you are giving the qbot code full access to the bot account you just created. Next, do not log out of Roblox. Simply close the tab. Once you start qbot, you will be automatically logged out of the bot account. Never share your cookie with anyone! It gives them full access to your bot account.
+Please note that by sharing this with Fantom Blox, you are giving the Fantom Blox code full access to the bot account you just created. Next, do not log out of Roblox. Simply close the tab. Once you start Fantom Blox, you will be automatically logged out of the bot account. Never share your cookie with anyone! It gives them full access to your bot account.
 
 ### 🍭 groupId
 To find this, go to your group page and copy the small string of numbers in the link.
 ### 🔢 maximumRank
-What do you want the maximum rank number that qbot can rank to, to be? It can't be above the Roblox bot's rank number.
+What do you want the maximum rank number that Fantom Blox can rank to, to be? It can't be above the Roblox bot's rank number.
 ### 📜 logchannelid
 If you don't want a log channel, type "false". Otherwise, follow the following instructions to set a log channel.  
 To do this you will need to first enable Developer Mode if it isn't already by first going into User Settings.
 
 Then go to Appearance on the left sidebar.
 
-![Example](https://i.gyazo.com/6562a46e4197ea4964af2f994345dd15.png)
+![Example](https://media.discordapp.net/attachments/817822882213789746/817824584518467604/unknown.png)
 
 Next, enable "Developer Mode" at the bottom.
 
-![Example](https://i.gyazo.com/b8d0de9060355795217428558bd3a6c3.png)
+![Example](https://media.discordapp.net/attachments/817822882213789746/817825433570508830/unknown.png)
 
-Next, exit out of settings right click on the channel you'd like qbot to log ranking actions in and click Copy ID.
+Next, exit out of settings right click on the channel you'd like Fantom Blox to log ranking actions in and click Copy ID.
 
-![Example](https://i.gyazo.com/185225fded6e3a7eeba6936c08ebc46f.png)
+![Example](https://media.discordapp.net/attachments/817822882213789746/817824608274612224/unknown.png)
 ### 📣 shoutchannelid
-Follow the same instructions as the previous step "What is the Discord log channel ID?", but instead of right clicking the ranking log channel, right click the channel you'd like qbot to log shout messages in.
+Follow the same instructions as the previous step "What is the Discord log channel ID?", but instead of right clicking the ranking log channel, right click the channel you'd like Fantom Blox to log shout messages in.
 
 ## 🚪 Invite your bot.
 Inviting the bot is easy. Just head back to the application page on [https://discord.com/developers](https://discord.com/developers) and click OAuth2 on the side. 
 
 Then, if you scroll down you will see Scopes and a ton of check boxes. Check the "bot" box so there is a check mark in the box.
 
-![Example](https://i.gyazo.com/3ada0791a75b28ed02336db0c04cc58c.png)
+![Example](https://media.discordapp.net/attachments/817822882213789746/817824634698858496/unknown.png?width=1025&height=262)
 
 Then scroll down to "Bot Permissions" and select the permissions you would like the bot to have. Note that if you don't give the bot the "Administrator" permission, you will need to make sure the bot has access to the channel that it has to respond to commands in.
 
-![Example](https://i.gyazo.com/d4ad6d95a2e25709df74bfdbc58df8ca.png)
+![Example](https://media.discordapp.net/attachments/817822882213789746/817824656513040384/unknown.png?width=914&height=422)
 
 Next, you can look at the bottom of scopes and head to the link it shows to invite the bot.
 
-![Example](https://i.gyazo.com/f6b1136836d4c87005f802e65dda5e3e.png)
+![Example](https://media.discordapp.net/attachments/817822882213789746/817824679535312946/unknown.png?width=1025&height=326)
 
 Once you head to that link, you will be prompted to choose what Discord server you would like to add your bot to.
 
@@ -122,7 +122,7 @@ The bot is now in your server!
 ## 🌅 Launch the bot
 You can launch the bot by clicking "Run" at the top middle of the repl but it will go offline soon if you don't do the next step.
 
-![Example](https://i.gyazo.com/0b631c59136018fe351e6bd33705ad0c.gif)
+![Example](https://cdn.discordapp.com/attachments/817822882213789746/817824745437397032/68747470733a2f2f692e6779617a6f2e636f6d2f306236333163353931333630313866653335316536626433333730356164.gif)
 
 ## 🛏️ Setting up UptimeRobot
 To set up UptimeRobot, head to [https://uptimerobot.com/](https://uptimerobot.com/) and create an account or sign in. Then head to the dashboard. Select "Add New Monitor" at the top left and set "Monitor Type" to "HTTP(s)". You can set the "Friendly Name" to anything, although to be more organized, we recommend setting it to your bot's name.
@@ -141,7 +141,7 @@ You can change your bot's activity by editing the `bot-status.json` file. First 
 ## 🔨 Discord API TOS
 Please note that Discord has a TOS for its API: [https://discord.com/developers/docs/legal](https://discord.com/developers/docs/legal)
 
-This TOS is being updated August 15th, 2020 and will require all bots to have a privacy policy (even if it just says you don't collect personal information and has a way to contact you with any privacy concerns). qbot does not have this built in so you will need to add this yourself. 
+This TOS is being updated August 15th, 2020 and will require all bots to have a privacy policy (even if it just says you don't collect personal information and has a way to contact you with any privacy concerns). Fantom Blox does not have this built in so you will need to add this yourself. 
 
 More info can be found on the [Discord Developers](https://discord.gg/discord-developers) server in [this](https://discord.com/channels/613425648685547541/697489244649816084/728031320625905794) message.
 
